@@ -49,3 +49,11 @@ Aplikasi marketplace barang bekas antarmahasiswa dan alumni, dibangun menggunaka
 - Pemeriksaan sintaks seluruh file PHP dan JavaScript dalam paket telah berhasil.
 - Pengujian fungsional pada XAMPP dilakukan oleh pengguna; lihat `TESTING-CHECKLIST.md` untuk rangkuman hasil yang dilaporkan.
 - Pengujian koneksi database secara langsung tidak dijalankan dari lingkungan penyusunan paket ini.
+
+## Kontribusi
+
+- Athirah Shabrina Arianto - Product Detail & Product Upload
+- Muhammad Achiles Wajdi Alfano - Register & My Profile
+- Radhika Nur Fathahillah - Login, Homepage, Database
+- Indira Alifa Zaskia Baskoro - Admin Dashboard & Integration
+- Ifsan Kurniansyah Ramadhan - My Items & Components
