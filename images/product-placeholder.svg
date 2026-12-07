@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect width="900" height="650" fill="#f2f2f2"/>
+<g fill="none" stroke="#999" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+<rect x="270" y="150" width="360" height="250" rx="18"/>
+<path d="M220 450h460l-45 42H265z"/>
+</g>
+<text x="450" y="555" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#777">Foto produk belum tersedia</text>
+</svg>
